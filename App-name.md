@@ -1,1 +1,1 @@
-APPName:LordWay
+LordWay
